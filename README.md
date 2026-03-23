@@ -1,2 +1,2 @@
 # kipu-nurse3
-Nurse Quiz - Daily Navigation
+Nurse Quiz - Navigation and Daily Tasks
